@@ -1,0 +1,56 @@
+name: game
+description: "Math Drop - a math game."
+publish_to: 'none'
+
+version: 1.0.0+1
+# برای نسخه دوم باید این کار و بکنی
+# +1  این شماره برای من است  هر دفعه  یکی بالا میره
+# 1.0.0 این هم باید یکی بره بالا حالا طبق تغییرات
+environment:
+  sdk: '>=3.4.4 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  url_launcher: ^6.3.0
+  cupertino_icons: ^1.0.6
+  sqflite: ^2.3.0
+  path: ^1.9.0
+  audioplayers: ^5.2.1
+  # share_plus: ^11.0.0
+  share_plus: ^10.0.0
+  flutter_soloud: ^2.1.0
+  shared_preferences: ^2.3.3
+  font_awesome_flutter: 10.7.0
+
+  # ---- Smart Notes ----
+  flutter_local_notifications: ^17.2.4
+  timezone: ^0.9.4
+  flutter_timezone: ^2.1.0
+  permission_handler: ^11.3.1
+  shamsi_date: ^1.0.1
+  hijri: ^3.0.0
+  crypto: ^3.0.3
+  image_picker: ^1.1.2
+  file_picker: ^8.1.2
+  path_provider: ^2.1.4
+  package_info_plus: ^9.0.1
+
+flutter_launcher_icons:
+  android: true
+  image_path: "assets/icon/app_icon.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/icon/app_icon.png"
+  adaptive_icon_padding: 0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.4
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
